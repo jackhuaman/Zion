@@ -29,7 +29,8 @@
 
 <style>
 :root{
-  --cover:url(assets/gracia-infinita.jpg);
+  --cover:url(assets/gracia-infinita_large.png);
+  --hero-background:url(assets/gracia-infinita_large.png);
   --bg:#0b0b0c;
   --panel:#131315;
   --fg:#f2ede4;
@@ -76,7 +77,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.9);backdrop-fi
   position:absolute;
   z-index:-3;
   inset:-3%;
-  background:var(--cover) center 30%/cover no-repeat;
+  background:var(--hero-background) center 30%/cover no-repeat;
   transform:scale(1.08);
   will-change:transform;
   animation:heroDrift 22s ease-in-out infinite alternate;
@@ -274,7 +275,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.9);backdrop-fi
 @keyframes heroReveal{to{opacity:1;transform:translateY(0)}}
 /* Marquee */
 .marquee{background:var(--gold);color:#111;overflow:hidden;white-space:nowrap;padding:12px 0}
-.track{display:inline-block;animation:marquee 28s linear infinite;font-size:13px;letter-spacing:1px}
+.track{display:inline-block;animation:marquee 28s linear infinite;font-size:32px;letter-spacing:1px}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* Sections */
@@ -422,7 +423,7 @@ footer a:hover img{opacity:1}
       </div>
 
       <div class="hero-side">
-        <p>En medio del mar, una luz que no se apaga. El primer capítulo de ZION es una canción sobre la esperanza que encuentra a quien la busca.</p>
+        <p>La gracia no es solamente lo que Dios nos da cuando caemos; es la expresión de quién es Él y de cómo nos ama. 2 Corintios 12:9: Su poder se perfecciona en nuestra debilidad. Hebreos 4:16: Podemos acercarnos confiadamente al trono de la gracia.Efesios 2:4-5: Dios, por su gran amor y misericordia, nos dio vida.</p>
         <div class="btns">
           <a class="btn pri" href="#musica">Escuchar ahora <span aria-hidden="true">↗</span></a>
           <a class="btn ghost" href="#single">Conoce el single</a>
@@ -447,7 +448,7 @@ footer a:hover img{opacity:1}
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="track cond">
-      Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦&nbsp;
+      Gracia Infinita ✦ Primer single ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦ Gracia Infinita ✦ Primer single ✦ ZION ✦&nbsp;
     </div>
   </div>
 
@@ -461,7 +462,7 @@ footer a:hover img{opacity:1}
           <img src="assets/gracia-infinita.jpg" alt="Portada del single Gracia Infinita de ZION" width="512" height="512" loading="lazy">
         </div>
         <div class="reveal">
-          <p class="p">«Gracia Infinita» marca el inicio del camino de ZION. Una canción que nace de la calma después de la tormenta y que abre la puerta a nuestro primer EP.</p>
+          <p class="p">Muchas veces creemos que necesitamos ser fuertes o perfectos para acercarnos a Dios, pero su gracia nos recuerda que no fue nuestra fuerza, sino su misericordia la que nos sostuvo. Su amor nos encuentra en medio de nuestras debilidades, nos levanta, nos restaura y nos recibe como hijos. No merecemos su gracia, pero Él nos ama incondicionalmente. Hoy, esta canción es una expresión de gratitud y entrega a Dios, reconociendo que no hay nada como su amor y que su gracia es infinita.</p>
           <div class="facts">
             <div><span>Artista</span><b>ZION</b></div>
             <div><span>Título</span><b>Gracia Infinita</b></div>
@@ -487,11 +488,7 @@ footer a:hover img{opacity:1}
     <div class="wrap">
       <div class="eyebrow">02 / Música</div>
       <h2 class="cond reveal">Discografía</h2>
-      <div class="tabs" role="tablist" aria-label="Filtrar discografía">
-        <button class="tab" role="tab" data-f="all" aria-selected="true" type="button">Todo</button>
-        <button class="tab" role="tab" data-f="single" aria-selected="false" type="button">Singles</button>
-        <button class="tab" role="tab" data-f="ep" aria-selected="false" type="button">EP</button>
-      </div>
+     
       <div class="disc" aria-live="polite">
         <div class="item" data-t="single">
           <div class="thumb">
@@ -500,22 +497,8 @@ footer a:hover img{opacity:1}
           <h3 class="cond">Gracia Infinita</h3>
           <small>Single · Ya disponible</small>
         </div>
-        <div class="item" data-t="single">
-          <div class="thumb soon">
-            <img src="assets/gracia-infinita.jpg" alt="" width="300" height="300" loading="lazy">
-            Próximamente
-          </div>
-          <h3 class="cond">Próximo single</h3>
-          <small>Single · Por anunciar</small>
-        </div>
-        <div class="item" data-t="ep">
-          <div class="thumb soon">
-            <img src="assets/gracia-infinita.jpg" alt="" width="300" height="300" loading="lazy">
-            Próximamente
-          </div>
-          <h3 class="cond">Primer EP</h3>
-          <small>EP · Por anunciar</small>
-        </div>
+        
+       
       </div>
       <div class="platforms">
         <!-- Reemplaza estos enlaces con los oficiales de ZION -->
@@ -543,7 +526,7 @@ footer a:hover img{opacity:1}
   <!-- REDES / CTA -->
   <section class="cta" id="redes">
     <div class="eyebrow">04 / Síguenos</div>
-    <h2 class="cond reveal" style="margin-bottom:30px">Sé parte de<br>lo que viene.</h2>
+    <h2 class="cond reveal" style="margin-bottom:30px">Sé parte de lo que viene.</h2>
     <div class="btns">
       <!-- Reemplaza con los perfiles oficiales -->
       <a class="btn pri" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
